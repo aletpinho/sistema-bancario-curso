@@ -1,19 +1,27 @@
 
 public class Cliente {
 
+    private int id;
+    private String nome;
+    private String cpf;
+
     public Cliente() {
     }
 
-    // Exemplo de métodos provisórios (substitua pelos nomes exatos do seu contrato):
-    public String getNome() {
-        return null;
-    }
-
     public int getId() {
-        return 0;
+        return this.id;
     }
 
-    public boolean isAtivo() {
-        return false;
+    public String getNome() {
+        return this.nome;
+    }
+
+    public String getCpf() {
+        return this.cpf;
+    }
+
+
+    public String descrever() {
+        return "Cliente Nro: " + this.id + " - " + this.nome + " - CPF: " + this.cpf + ")";
     }
 }
