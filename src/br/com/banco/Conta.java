@@ -2,7 +2,7 @@ import java.math.BigDecimal;
 
 public class Conta {
 
-    public Conta() {
+    public Conta(int par, Cliente titular) {
     }
 
     // Exemplo de métodos provisórios (substitua pelos nomes exatos do seu contrato):
